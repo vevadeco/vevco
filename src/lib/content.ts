@@ -212,7 +212,7 @@ export const faqs = [
   {
     question: "Which cities do you serve?",
     answer:
-      "We are a Hamilton-area studio and regularly work with businesses in Hamilton, Burlington, Oakville, St. Catharines, and the Niagara region. Most projects run over video. In-person meetings in Hamilton are available when they help. Email sales@vevade.com or call 289-855-0968.",
+      "We are a Hamilton-area studio and regularly work with businesses in Hamilton, Burlington, Oakville, St. Catharines, and the Niagara region. Most projects run over video. In-person meetings in Hamilton are available when they help. Email sales@vevade.com or call 905-531-3848.",
   },
   {
     question: "How much does a website or Shopify project cost?",
@@ -237,7 +237,7 @@ export const faqs = [
   {
     question: "What happens after I submit a request?",
     answer:
-      "We review the brief within one business day and schedule a free 30-minute discovery call. You can also start by emailing sales@vevade.com or calling 289-855-0968.",
+      "We review the brief within one business day and schedule a free 30-minute discovery call. You can also start by emailing sales@vevade.com or calling 905-531-3848.",
   },
 ] as const;
 

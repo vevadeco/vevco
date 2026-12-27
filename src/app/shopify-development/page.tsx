@@ -17,7 +17,7 @@ const faqs = [
     question:
       "Do you build Shopify stores for Hamilton, Burlington, and Niagara?",
     answer:
-      "Yes. Shopify e-commerce is a core Vevade service for businesses in Hamilton, Burlington, Oakville, St. Catharines, and the Niagara region. The studio has been at this since 2012. Email sales@vevade.com or call 289-855-0968 for a free proposal.",
+      "Yes. Shopify e-commerce is a core Vevade service for businesses in Hamilton, Burlington, Oakville, St. Catharines, and the Niagara region. The studio has been at this since 2012. Email sales@vevade.com or call 905-531-3848 for a free proposal.",
   },
   {
     question: "How much does Shopify development cost?",
@@ -126,7 +126,7 @@ export default function ShopifyDevelopmentPage() {
           the <TextLink href="/#work">homepage work section</TextLink>. Email{" "}
           <TextLink href="mailto:sales@vevade.com">sales@vevade.com</TextLink>{" "}
           or call{" "}
-          <TextLink href="tel:+1-289-855-0968">289-855-0968</TextLink> with a
+          <TextLink href="tel:+1-905-531-3848">905-531-3848</TextLink> with a
           link to the current site if you have one.
         </p>
       </section>

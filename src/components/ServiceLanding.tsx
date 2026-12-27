@@ -98,10 +98,10 @@ export function ServiceLanding({
                 Request a free proposal
               </Link>
               <a
-                href="tel:+1-289-855-0968"
+                href="tel:+1-905-531-3848"
                 className="btn-secondary"
               >
-                Call 289-855-0968
+                Call 905-531-3848
               </a>
             </div>
             <ContactDetails className="mt-6 text-sm" />

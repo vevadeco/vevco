@@ -15,7 +15,7 @@ const faqs = [
   {
     question: "Do you design websites for St. Catharines businesses?",
     answer:
-      "Yes. Vevade designs and builds custom websites and Shopify stores for St. Catharines and the surrounding Niagara region. The studio is in the Hamilton area and has been operating since 2012. Reach us at sales@vevade.com or 289-855-0968.",
+      "Yes. Vevade designs and builds custom websites and Shopify stores for St. Catharines and the surrounding Niagara region. The studio is in the Hamilton area and has been operating since 2012. Reach us at sales@vevade.com or 905-531-3848.",
   },
   {
     question: "Which Niagara communities do you work with?",
@@ -116,7 +116,7 @@ export default function WebDesignStCatharinesPage() {
           Email{" "}
           <TextLink href="mailto:sales@vevade.com">sales@vevade.com</TextLink>{" "}
           or call{" "}
-          <TextLink href="tel:+1-289-855-0968">289-855-0968</TextLink> with
+          <TextLink href="tel:+1-905-531-3848">905-531-3848</TextLink> with
           what you sell and when you need it live. If we&apos;re the wrong
           fit, we&apos;ll say that on the first call.
         </p>

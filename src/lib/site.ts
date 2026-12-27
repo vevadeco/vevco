@@ -1,9 +1,9 @@
 export const SITE_URL = "https://www.vevade.com";
 export const SITE_NAME = "Vevade";
 export const CONTACT_EMAIL = "sales@vevade.com";
-export const CONTACT_PHONE_DISPLAY = "289-855-0968";
-export const CONTACT_PHONE_SCHEMA = "+1-289-855-0968";
-export const CONTACT_PHONE_TEL = "+1-289-855-0968";
+export const CONTACT_PHONE_DISPLAY = "905-531-3848";
+export const CONTACT_PHONE_SCHEMA = "+1-905-531-3848";
+export const CONTACT_PHONE_TEL = "+1-905-531-3848";
 
 export const HOME_TITLE =
   "Web Design & Shopify Development in Hamilton | Vevade";

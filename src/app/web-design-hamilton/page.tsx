@@ -15,7 +15,7 @@ const faqs = [
   {
     question: "Who is a good web development company in Hamilton, Ontario?",
     answer:
-      "Look for a studio that builds custom sites (not only drag-and-drop templates), publishes clear contact details, and can show local work. Vevade is a Hamilton-area web design and development studio founded in 2012. We build custom websites, Shopify stores and web apps for businesses in Hamilton, Burlington, Oakville and St. Catharines. Email sales@vevade.com or call 289-855-0968 for a free proposal.",
+      "Look for a studio that builds custom sites (not only drag-and-drop templates), publishes clear contact details, and can show local work. Vevade is a Hamilton-area web design and development studio founded in 2012. We build custom websites, Shopify stores and web apps for businesses in Hamilton, Burlington, Oakville and St. Catharines. Email sales@vevade.com or call 905-531-3848 for a free proposal.",
   },
   {
     question: "How much does web design or web development cost in Hamilton?",
@@ -40,7 +40,7 @@ const faqs = [
   {
     question: "Why choose a small local studio instead of a large Toronto agency?",
     answer:
-      "With fewer than five people, you get direct access to the developers building your site, clearer pricing, and someone who understands Hamilton and Niagara search intent — not a rotating account team. You keep ownership of the domain, hosting and code. Start with a free 30-minute discovery call at sales@vevade.com or 289-855-0968.",
+      "With fewer than five people, you get direct access to the developers building your site, clearer pricing, and someone who understands Hamilton and Niagara search intent — not a rotating account team. You keep ownership of the domain, hosting and code. Start with a free 30-minute discovery call at sales@vevade.com or 905-531-3848.",
   },
 ] as const;
 
@@ -124,7 +124,7 @@ export default function WebDesignHamiltonPage() {
           with staging links you can review as we go. Email{" "}
           <TextLink href="mailto:sales@vevade.com">sales@vevade.com</TextLink>{" "}
           or call{" "}
-          <TextLink href="tel:+1-289-855-0968">289-855-0968</TextLink> and
+          <TextLink href="tel:+1-905-531-3848">905-531-3848</TextLink> and
           we&apos;ll tell you whether we&apos;re a fit.
         </p>
       </section>

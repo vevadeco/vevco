@@ -15,7 +15,7 @@ const faqs = [
   {
     question: "Do you take web design projects in Burlington and Oakville?",
     answer:
-      "Yes. Vevade is based in the Hamilton area and builds custom websites, Shopify stores, and small web apps for Burlington and Oakville businesses. The studio was founded in 2012. Email sales@vevade.com or call 289-855-0968 to talk through a project.",
+      "Yes. Vevade is based in the Hamilton area and builds custom websites, Shopify stores, and small web apps for Burlington and Oakville businesses. The studio was founded in 2012. Email sales@vevade.com or call 905-531-3848 to talk through a project.",
   },
   {
     question: "How much does a website cost for a Burlington business?",
@@ -117,7 +117,7 @@ export default function WebDesignBurlingtonPage() {
           Email{" "}
           <TextLink href="mailto:sales@vevade.com">sales@vevade.com</TextLink>{" "}
           or call{" "}
-          <TextLink href="tel:+1-289-855-0968">289-855-0968</TextLink> if you
+          <TextLink href="tel:+1-905-531-3848">905-531-3848</TextLink> if you
           want a proposal rather than a pitch deck.
         </p>
       </section>
